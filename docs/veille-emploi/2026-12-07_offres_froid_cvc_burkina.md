@@ -17,6 +17,8 @@ Profil visé : technicien frigoriste, BEP + BAC Pro Froid et Climatisation, 6 an
 
 ### Détail de l'offre SONABEL (communiqué du 03/12/2026)
 
+Confirmé le 07/12/2026 sur le communiqué officiel de 18 pages (daté du 03/12/2026, signé et cacheté par le Directeur général) : le poste n° 11, les conditions, le dossier et les dates ci-dessous y figurent à l'identique. L'avis couvre 30 profils pour 625 postes au total ; le poste n° 11 est le seul qui demande un diplôme en froid et climatisation.
+
 - **Diplôme exigé** : BEP d'État en froid et climatisation.
 - **Compétences** : maîtrise du froid et de la climatisation, maintenance industrielle, règles de sécurité, secourisme et lutte contre l'incendie, travail sous pression.
 - **Conditions** : nationalité burkinabè, 18 à 45 ans au 1er janvier 2026, bonne moralité, disponibilité immédiate, accepter de servir partout.
